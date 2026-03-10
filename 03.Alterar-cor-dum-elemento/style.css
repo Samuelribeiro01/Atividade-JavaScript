@@ -1,0 +1,7 @@
+button {
+    cursor: pointer;
+}
+
+body {
+    transition: background-color 0.5s;
+}
